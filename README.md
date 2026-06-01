@@ -105,19 +105,24 @@ Develop an AI-powered PM10 forecasting system capable of predicting air pollutan
 ## Project Structure
 
 ```text
-pm10-prediction-svm/
-│
-├── data/
-│   └── air_quality_dataset.csv
-│
-├── notebooks/
-├── models/
+├── data/                    # Kaggle dataset storage (city_day.csv)
 ├── results/
-├── src/
+│   ├── figures/             # EDA and evaluation plots
+│   └── reports/             # Metrics and predictions CSV
+├── models/                  # Trained SVR model and scaler
+├── src/                     # Preprocessing, training, evaluation modules
+├── scripts/                 # Kaggle download and sample data utilities
+├── notebooks/               # Optional Jupyter notebooks
+├── docs/                    # Methodology documentation
+├── main.py                  # Main execution entry point
 ├── requirements.txt
-├── README.md
-└── main.py
+├── HOW_TO_RUN.md            # Step-by-step run instructions
+└── README.md
 ```
+
+## Quick Start
+
+See **[HOW_TO_RUN.md](HOW_TO_RUN.md)** for setup, dataset download, and running `main.py`.
 
 ---
 
